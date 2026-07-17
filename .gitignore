@@ -1,0 +1,14 @@
+*.o
+*.exe
+*.dll
+*.lib
+*.a
+dist/
+build/output/
+*.swp
+*.tmp
+*.log
+.vs/
+.vscode/
+__pycache__/
+*.pyc
